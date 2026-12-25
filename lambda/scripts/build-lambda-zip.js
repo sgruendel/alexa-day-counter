@@ -5,12 +5,13 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 
 const sourceFile = fileURLToPath(import.meta.url);
-const DEV_ONLY_FILES = new Set(['eslint.config.js', 'jsconfig.json', 'output.json']);
+const RUNTIME_JSON_FILES = new Set(['package.json', 'package-lock.json']);
+const DEV_ONLY_FILES = new Set(['eslint.config.js']);
 
-/** Top-level files the Lambda needs at runtime: package manifests, source modules, and JSON data. */
+/** Top-level files the Lambda needs at runtime: package manifests and source modules. */
 export function runtimeFiles(fileNames) {
     return fileNames
-        .filter((name) => (name.endsWith('.js') || name.endsWith('.json')) && !DEV_ONLY_FILES.has(name))
+        .filter((name) => RUNTIME_JSON_FILES.has(name) || (name.endsWith('.js') && !DEV_ONLY_FILES.has(name)))
         .sort();
 }
 
