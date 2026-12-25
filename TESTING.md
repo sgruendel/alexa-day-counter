@@ -1,6 +1,6 @@
 # Testing Day Counter
 
-Run `mise install` from the repository root to install Node 24, matching the Lambda runtime in `ask-resources.json`.
+Run `mise install` from the repository root to install Node 26, matching the Lambda runtime in `ask-resources.json`.
 Run the commands below through `mise exec --` from `lambda/` after `mise exec -- npm ci`.
 
 | Command | Scope | External access |
@@ -20,7 +20,7 @@ with an in-memory store.
 `mise exec -- npm test` includes unexecuted runtime files in coverage and enforces at least 90% line, statement, and
 function coverage and 85% branch coverage. Reports are written to `lambda/coverage/`.
 
-GitHub Actions runs lint and the offline suite on Node 24 in both UTC and Europe/Berlin. Running in both time zones
+GitHub Actions runs lint and the offline suite on Node 26 in both UTC and Europe/Berlin. Running in both time zones
 helps catch date handling that accidentally depends on the Lambda host time zone.
 
 ## Deployed Alexa workflows

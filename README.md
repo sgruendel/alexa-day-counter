@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/sgruendel/alexa-day-counter/actions/workflows/node.js.yaml/badge.svg?branch=master)](https://github.com/sgruendel/alexa-day-counter/actions/workflows/node.js.yaml)
 [![Depfu](https://badges.depfu.com/badges/b53a5844adbe45cd2f9017a4b0434a5b/count.svg)](https://depfu.com/github/sgruendel/alexa-day-counter?project_id=37846)
-[![Node.js 24](https://img.shields.io/badge/Node.js-24-339933?logo=nodedotjs&logoColor=white)](mise.toml)
+[![Node.js 26](https://img.shields.io/badge/Node.js-26-339933?logo=nodedotjs&logoColor=white)](mise.toml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
 Alexa Skill for persistent counting of events per day.
